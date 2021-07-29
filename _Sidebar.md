@@ -1,4 +1,4 @@
-* [[ Onboarding ]]
+* [[ ]]
 * [[ Communication ]]
   * [[ issue details ]]
 * [[ Directory ]]
@@ -6,4 +6,5 @@
   * [[ About ]]
   * [[ Branch Workflow ]]
   * [[ Config.yml ]]
-* [[Academic Integrity]]
+* [[Syllabus]]
+  * [[Academic Integrity]]
