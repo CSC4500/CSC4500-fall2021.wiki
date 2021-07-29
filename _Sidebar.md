@@ -6,4 +6,4 @@
   * [[ About ]]
   * [[ Branch Workflow ]]
   * [[ Config.yml ]]
-*[[Academic Integrity]]
+* [[Academic Integrity]]
