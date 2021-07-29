@@ -10,7 +10,7 @@
   * [[Academic Integrity]]
   * [[Course Description]]
   * [[Course Assignments and Valuation]]
-  * [[Aurora Policies ad Procedures]]
+  * [[Aurora Policies and Procedures]]
     * [[Aurora University Mission Statement]]
     * [[Aurora University Core Values]]
     * [[Aurora University Learning Outcomes]]
