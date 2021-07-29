@@ -1,0 +1,1 @@
+Aurora University is an inclusive community dedicated to the transformative power of learning. As a teaching-centered institution, we encourage undergraduate and graduate students to discover what it takes to build meaningful and examined lives. Our singular goal is to empower our students to achieve lasting personal and professional success.
