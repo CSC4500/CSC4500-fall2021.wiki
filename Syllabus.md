@@ -98,13 +98,14 @@ The midterm exam will consist of information covered in the first 8 weeks of cla
 
 **Final Presentation:** 
 
-The final presentation will be a demo of your database project. You and your partner will get 10 minutes to present the project’s successes, challenges and demonstrate the database for the class. Students will also answer any questions during this time. 
+The final presentation will be a demo of your database project. You and your partner will get 7 - 9 minutes to present the project’s successes, challenges and demonstrate the database for the class. Students will also answer any questions during this time. 
 
 **Participation:** 
 
-Participation will account for 5% of the student’s grade and can be achieved in several ways, such as answering and resolving peer’s GitHub issues, providing thoughtful (and documented) feedback on peer’s database projects, and/or meaningful contributions during class discussions. 
+Participation will account for 5% of the student’s grade and can be achieved in several ways, such as answering and resolving peer’s GitHub issues, providing thoughtful (and documented) feedback on peer’s database projects, peer reviews, and meaningful contributions during class discussions. 
 
 
 ***
+
 
 
