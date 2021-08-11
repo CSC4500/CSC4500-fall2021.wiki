@@ -1,7 +1,3 @@
 * [[Syllabus]]
-  * [[Aurora Policies and Procedures]]
-    * [[Aurora University Mission Statement]]
-    * [[Aurora University Core Values]]
-    * [[Aurora University Learning Outcomes]]
 * [[Helpful Links]]
 * [[Fun Tech Tings]]
